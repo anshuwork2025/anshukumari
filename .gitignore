@@ -1,0 +1,11 @@
+.next/
+node_modules/
+out/
+.vercel/
+*.log
+.next-preview/
+.codex-backups/
+tmp/
+.env*
+!.env.example
+*.tsbuildinfo

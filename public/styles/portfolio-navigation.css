@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+.portfolio-header-mount { position: relative; z-index: 1000; }
+.floating-header { position: fixed; z-index: 1000; top: 28px; left: 50%; display: flex; align-items: center; justify-content: space-between; gap: 20px; width: min(810px, calc(100% - 48px)); min-height: 70px; padding: 8px 16px; border: 1px solid #dfe5ed; border-radius: 999px; background: rgba(255,255,255,.93); box-shadow: 0 4px 16px rgba(35,55,82,.08); transform: translateX(-50%); backdrop-filter: blur(14px); transition: transform .22s ease, opacity .22s ease; }
+.floating-header.is-hidden { transform: translate(-50%, calc(-100% - 18px)); opacity: 0; pointer-events: none; }
+.floating-header.is-hidden:focus-within { transform: translateX(-50%); opacity: 1; pointer-events: auto; }
+.floating-header .wordmark { display: inline-flex; align-items: center; gap: 10px; color: inherit; font-family: 'Caveat', 'Segoe Print', cursive; font-size: 23px; font-weight: 700; letter-spacing: 0; text-decoration: none; text-transform: none; white-space: nowrap; }
+.floating-header .header-avatar { display: block; flex: 0 0 46px; width: 46px; height: 46px; padding: 4px; border: 1px solid #e0e7ee; border-radius: 50%; background: #fff; object-fit: contain; object-position: center; }
+.floating-header .main-nav { display: flex; align-items: center; gap: clamp(13px, 2.2vw, 30px); font-family: 'DM Sans', Arial, sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0; text-transform: none; white-space: nowrap; }
+.floating-header .main-nav { position: static; top: auto; z-index: auto; border: 0; background: transparent; backdrop-filter: none; }
+.floating-header .main-nav a { display: inline-flex; align-items: center; gap: 5px; color: inherit; text-decoration: none; transition: color .18s ease; }
+.floating-header .main-nav a:hover { color: #3155e7; }
+.floating-header .resume-link { padding: 8px 14px; border: 2px solid #e1e8f0; border-radius: 999px; background: #f9fafc; }
+.portfolio-projects-back { display: block; width: min(740px, calc(100% - 48px)); margin: 120px auto 18px; color: #536a7a; font-family: 'Space Mono', 'Courier New', monospace; font-size: 12px; text-decoration: none; transition: color .18s ease, transform .18s ease; }
+.portfolio-projects-back:hover { color: #3155e7; transform: translateX(-2px); }
+.portfolio-projects-back:focus-visible { outline: 2px solid #3155e7; outline-offset: 4px; border-radius: 2px; }
+
+/* Shared portfolio ending used by the standalone research case studies. */
+.airbnb-report-footer { display: flex; justify-content: space-between; align-items: center; gap: 18px; width: min(740px, calc(100% - 48px)); margin: 0 auto; padding: 28px 0 35px; border-top: 1px solid #deded8; }
+.airbnb-report-footer span { color: #667477; font-family: 'Space Mono', 'Courier New', monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+.airbnb-report-footer a { color: #262b2b; font-family: 'Caveat', 'Segoe Print', cursive; font-size: 24px; text-decoration: none; }
+.airbnb-report-footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.site-footer { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: end; padding: 42px clamp(24px, 6vw, 88px) 24px; border-top: 1px solid rgba(41, 47, 42, .14); background: #f5f3ed; color: #20211f; font-family: 'DM Sans', Arial, sans-serif; line-height: 1.65; }
+.site-footer > div:first-child .eyebrow { display: block; color: #64666e; font-family: 'Space Mono', 'Courier New', monospace; font-size: 10px; line-height: 1.5; letter-spacing: .12em; text-transform: uppercase; }
+.site-footer > div:first-child p { margin: 7px 0 0; font-family: 'Caveat', 'Segoe Print', cursive; font-size: 26px; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 12px 22px; font-family: 'Space Mono', 'Courier New', monospace; font-size: 11px; }
+.footer-links a { color: inherit; text-decoration: none; }
+.footer-links a:hover { color: #3155e7; }
+.footer-signoff { grid-column: 1 / -1; margin: 16px 0 0; color: #65665f; font-family: 'Space Mono', 'Courier New', monospace; font-size: 9px; letter-spacing: .05em; }
+.photo-stack-controls-unlabeled { justify-content: flex-end; }
+
+@media (max-width: 760px) {
+  .floating-header { top: 10px; width: calc(100% - 24px); min-height: 58px; gap: 10px; padding: 6px 10px; }
+  .floating-header .wordmark { gap: 6px; font-size: 18px; }
+  .floating-header .header-avatar { flex-basis: 36px; width: 36px; height: 36px; }
+  .floating-header .main-nav { gap: clamp(4px, 1vw, 7px); font-size: clamp(9px, 1.45vw, 11px); }
+  .floating-header .resume-link { padding: 5px 7px; }
+}
+@media (max-width: 520px) {
+  .floating-header { width: calc(100% - 20px); padding-inline: 8px; }
+  .floating-header .wordmark { font-size: 16px; }
+  .floating-header .header-avatar { flex-basis: 32px; width: 32px; height: 32px; }
+  .floating-header .main-nav { gap: 4px; font-size: clamp(9px, 2.55vw, 10px); }
+  .portfolio-projects-back { width: calc(100% - 48px); margin-top: 94px; margin-bottom: 14px; font-size: 12px; }
+}
+
+@media (max-width: 760px) {
+  .airbnb-report-footer { align-items: flex-start; flex-direction: column; width: calc(100% - 38px); padding: 25px 0 30px; }
+  .airbnb-report-footer a { font-size: 22px; }
+  .site-footer { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 32px 20px 22px; }
+  .site-footer > div:first-child p { max-width: 28ch; font-size: clamp(23px, 6vw, 26px); line-height: 1.15; }
+  .footer-links { gap: 12px 18px; }
+  .footer-signoff { grid-column: auto; margin-top: 4px; line-height: 1.7; }
+}
