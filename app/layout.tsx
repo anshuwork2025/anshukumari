@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
 import { NavigationScrollBehavior } from "@/components/navigation-scroll-behavior";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "Anshu Kumari — Psychology, People & Experience",
@@ -16,6 +17,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <SiteHeader />
         <NavigationScrollBehavior />
         {children}
+        <Analytics />
       </body>
     </html>
   );
