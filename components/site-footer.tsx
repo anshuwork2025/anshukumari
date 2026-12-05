@@ -11,7 +11,7 @@ export function SiteFooter() {
         <a href="https://www.youtube.com/@anshuonli" target="_blank" rel="noreferrer">YouTube ↗</a>
         <a href="/downloads/Anshu_kumari.pdf" download>Resume ↓</a>
       </div>
-      <p className="footer-signoff">Curious by degree, creative by default, researcher by choice. ✳</p>
+      <p className="footer-credit">© 2026 Anshu Kumari. Made with Codex and curiosity. · Last updated: December 2026</p>
     </footer>
   );
 }
